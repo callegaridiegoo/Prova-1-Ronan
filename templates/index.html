@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestão</title>
+</head>
+<body>
+  <h1>Sistema de Gestão</h1>
+  <p>Bem-vindo ao sistema desenvolvido com Flask.</p>
+  <form method="POST">
+    <nav>
+        <label for="KM" class="form-label">KM</label>
+        <input type="number" class="form-control" id="KM" name="KM" Required><br>
+
+        <label for="Consumo" class="form-label">Consumo</label>
+        <input type="number" class="form-control" id="Consumo" name="Consumo" Required><br>
+
+        <label for="Preço_litro" class="form-label">Preço_Litro</label>
+        <input type="number" class="form-control" id="Litro" name="Litro" Required><br>
+
+        <button type="submit" class="btn btn-primary">Calcular</button>
+
+        <h3>Resultado: {{resultado}}</h3>
+    </nav>
+  </form>
+
+
+
+
+    </div>
+  
+</body>
+</html>
